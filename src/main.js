@@ -53,7 +53,8 @@ const state = {
  */
 function updateFavicon(theme) {
   const isDark = theme === 'dark';
-  const href = isDark ? '/favicon-dark.svg' : '/favicon-light.svg';
+  const base = import.meta.env.BASE_URL;
+  const href = `${base}${isDark ? 'favicon-dark.svg' : 'favicon-light.svg'}`;
   
   const existingLink = document.querySelector("link[rel~='icon']");
   const newLink = document.createElement('link');

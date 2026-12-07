@@ -2,7 +2,7 @@
 <html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon-light.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon-light.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f2faf6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#15141B" media="(prefers-color-scheme: dark)" />
@@ -14,7 +14,7 @@
         document.documentElement.setAttribute('data-theme', theme);
         const link = document.querySelector("link[rel~='icon']");
         if (link) {
-          link.href = theme === 'dark' ? '/favicon-dark.svg' : '/favicon-light.svg';
+          link.href = theme === 'dark' ? './favicon-dark.svg' : './favicon-light.svg';
         }
         const savedLang = localStorage.getItem('clemverter_lang');
         const lang = (savedLang === 'fr' || savedLang === 'en')
@@ -31,6 +31,7 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://clementtorchiat.github.io/clemverter/" />
     <meta property="og:title" content="clemverter — Convertisseur & Compresseur d'images Cozy & Illimité" />
     <meta property="og:description" content="Convertissez et compressez vos images sans limite journalière, 100% en local et respectueux de votre vie privée." />
     
